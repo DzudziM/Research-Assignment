@@ -1,2 +1,1 @@
-# Research-Assignment
-BrightLearn research Assignment introducing data concepts to the course beginner candidates
+The repository is for a research about data science concepts that will be introduced throughout the course. It explained in details what database, data warehouse, SQL, LLM, LM and and many other concepts are and how they factor in the course.
